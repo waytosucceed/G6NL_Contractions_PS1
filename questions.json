@@ -1,0 +1,157 @@
+{
+  "heading": "Contractions",
+  "topics": [
+    {
+      "heading": "Contractions",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "\"You're\" and \"your\" are interchangeable contractions.",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "The contraction for \"he will\" is _______.",
+    "options": ["he’ll", "hel’l"],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "\"They _______ (are not) coming to the party.\"",
+    "options": ["aren’t", "are’nt"],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "\"_______ (It has) been raining all day.\"",
+    "options": ["It’s", "Its’", "Both a and b"],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "\"I'm\" can be used as a contraction for both \"I am\" and \"I have.\"",
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "\"I _______ (have) been waiting for an hour.\"",
+    "options": ["I’ve", "I’ll"],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which contraction represents \"I would\"?",
+    "options": ["I'd", "I'll", "I've", "I'm"],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "What is the contraction for \"does not\"?",
+    "options": ["Don't", "Doesn't", "Didn't", "Dosen't"],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "\"We _______ (would have) gone if we had known.\"",
+    "options": ["wouldv’e", "would’ve"],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of these is a correct contraction for \"we have\"?",
+    "options": ["We're", "We've", "We'd", "We'll"],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Which contraction is formed from \"could have\"?",
+    "options": ["Could've", "Could'f", "Coulda", "Could have"],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which of these is a correct contraction for \"should have\"?",
+    "options": ["Should've", "Should'f", "Shoulda", "Should of"],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Which contraction is formed from \"will not\"?",
+    "options": ["Willn't", "Won't", "Will't", "Wouldn't"],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "What is the correct contraction for \"you will\"?",
+    "options": ["You're", "You've", "You'll", "Youl"],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Which of these is not a correct contraction?",
+    "options": ["Weren't", "Can't", "Didn't", "Amn't"],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": "Fill in the blank: \"We _______ been to Paris before, but we're excited to go again.\"",
+    "options": ["'ve", "'re", "'d"],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Choose the correct contraction for the underlined words: \"They are not coming to the party tonight.\"",
+    "options": ["Theyr’e not", "They aren't", "They'ren't", "They'ven't"],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Which sentence uses contractions correctly?",
+    "options": [
+      "Your going to love it when you see what I've bought.",
+      "You're going to love it when you see what I've bought.",
+      "Your going to love it when you see what Ive bought.",
+      "You're going to love it when you see what I'v bought."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which contraction is used incorrectly in this sentence? \"It's a beautiful day, and I think we'll go for a walk, won't we?\"",
+    "options": ["It's", "we'll", "won't", "All contractions are used correctly"],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "Choose the correct contraction for the underlined words: \"She has not finished her homework yet.\"",
+    "options": ["She'sn't", "She hasn't", "She'ven't", "She's not"],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "Which sentence shows the meaning of the idiom “Fortune favours the bold”?",
+    "options": [
+      "She stayed at home and avoided all challenges.",
+      "He took a chance by entering the art contest, and he won first place.",
+      "They refused to try new things because they were nervous."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the idiom “Easy come, easy go” mean?",
+    "options": [
+      "Things that are gained easily can be lost just as quickly",
+      "Life is always very simple and easy",
+      "You should always hold on tightly to everything you get"
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
